@@ -1,3 +1,5 @@
+"""Write the single entry line to entry.txt in the output directory."""
+
 import os
 
 LINE = (
